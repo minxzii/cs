@@ -1,0 +1,3 @@
+user_steps int(input("How many steps did you take today.")
+
+file_variable = open(
